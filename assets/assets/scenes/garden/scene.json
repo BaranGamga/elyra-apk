@@ -1,0 +1,321 @@
+{
+ "id": "garden",
+ "size": [
+  1122,
+  1402
+ ],
+ "moon": {
+  "center": [
+   902,
+   208
+  ],
+  "radius": 153
+ },
+ "cats": [
+  {
+   "base": [
+    405,
+    317
+   ],
+   "halfWidth": 25,
+   "height": 57,
+   "sound": "mırr",
+   "tail": {
+    "kind": "bent",
+    "root": [
+     379,
+     313
+    ],
+    "tip": [
+     361,
+     318
+    ],
+    "move": [
+     1,
+     -7
+    ],
+    "radius": 9
+   }
+  },
+  {
+   "base": [
+    222,
+    371
+   ],
+   "halfWidth": 42,
+   "height": 44,
+   "sound": "miyav"
+  },
+  {
+   "base": [
+    253,
+    817
+   ],
+   "halfWidth": 25,
+   "height": 67,
+   "sound": "prrr",
+   "tail": {
+    "kind": "drawn",
+    "root": [
+     230,
+     813
+    ],
+    "bend": [
+     218,
+     816
+    ],
+    "tip": [
+     218,
+     799
+    ],
+    "width": 2.5,
+    "color": "#f0e0dc",
+    "always": false
+   }
+  },
+  {
+   "base": [
+    367,
+    985
+   ],
+   "halfWidth": 27,
+   "height": 69,
+   "sound": "mırnav",
+   "tail": {
+    "kind": "bent",
+    "root": [
+     342,
+     979
+    ],
+    "tip": [
+     326,
+     983
+    ],
+    "move": [
+     1,
+     -7
+    ],
+    "radius": 9
+   }
+  },
+  {
+   "base": [
+    795,
+    921
+   ],
+   "halfWidth": 41,
+   "height": 50,
+   "sound": "hrrr",
+   "tail": {
+    "kind": "drawn",
+    "root": [
+     834,
+     916
+    ],
+    "bend": [
+     848,
+     920
+    ],
+    "tip": [
+     847,
+     903
+    ],
+    "width": 2.6,
+    "color": "#5c5866",
+    "always": false
+   }
+  },
+  {
+   "base": [
+    893,
+    1094
+   ],
+   "halfWidth": 32,
+   "height": 83,
+   "sound": "mırr",
+   "tail": {
+    "kind": "drawn",
+    "root": [
+     921,
+     1089
+    ],
+    "bend": [
+     936,
+     1092
+    ],
+    "tip": [
+     936,
+     1073
+    ],
+    "width": 2.7,
+    "color": "#6b5a5c",
+    "always": false
+   }
+  },
+  {
+   "base": [
+    241,
+    1168
+   ],
+   "halfWidth": 48,
+   "height": 48,
+   "sound": "miyav"
+  }
+ ],
+ "wind": [
+  {
+   "center": [
+    130,
+    90
+   ],
+   "radius": [
+    190,
+    130
+   ],
+   "strength": 0.9
+  },
+  {
+   "center": [
+    260,
+    190
+   ],
+   "radius": [
+    120,
+    110
+   ],
+   "strength": 1
+  },
+  {
+   "center": [
+    80,
+    230
+   ],
+   "radius": [
+    120,
+    110
+   ],
+   "strength": 0.7
+  },
+  {
+   "center": [
+    60,
+    560
+   ],
+   "radius": [
+    130,
+    150
+   ],
+   "strength": 1
+  },
+  {
+   "center": [
+    240,
+    540
+   ],
+   "radius": [
+    80,
+    50
+   ],
+   "strength": 0.6
+  },
+  {
+   "center": [
+    450,
+    690
+   ],
+   "radius": [
+    100,
+    110
+   ],
+   "strength": 0.7
+  },
+  {
+   "center": [
+    615,
+    780
+   ],
+   "radius": [
+    110,
+    75
+   ],
+   "strength": 0.9
+  },
+  {
+   "center": [
+    90,
+    850
+   ],
+   "radius": [
+    130,
+    130
+   ],
+   "strength": 0.7
+  },
+  {
+   "center": [
+    540,
+    920
+   ],
+   "radius": [
+    120,
+    80
+   ],
+   "strength": 0.7
+  },
+  {
+   "center": [
+    610,
+    1030
+   ],
+   "radius": [
+    40,
+    70
+   ],
+   "strength": 0.6
+  },
+  {
+   "center": [
+    80,
+    1260
+   ],
+   "radius": [
+    190,
+    150
+   ],
+   "strength": 0.7
+  },
+  {
+   "center": [
+    690,
+    1180
+   ],
+   "radius": [
+    90,
+    70
+   ],
+   "strength": 0.7
+  },
+  {
+   "center": [
+    890,
+    1140
+   ],
+   "radius": [
+    130,
+    50
+   ],
+   "strength": 0.35
+  },
+  {
+   "center": [
+    1000,
+    1220
+   ],
+   "radius": [
+    40,
+    80
+   ],
+   "strength": 0.6
+  }
+ ]
+}

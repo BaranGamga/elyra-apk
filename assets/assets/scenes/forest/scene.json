@@ -1,0 +1,189 @@
+{
+ "id": "forest",
+ "size": [1122, 1402],
+ "moon": {
+  "center": [680, 265],
+  "radius": 157
+ },
+ "cats": [
+  {
+   "base": [319, 186],
+   "halfWidth": 36,
+   "height": 42,
+   "sound": "mırr",
+   "tail": {
+    "kind": "bent",
+    "root": [262, 188],
+    "tip": [259, 206],
+    "move": [9, 0],
+    "radius": 10
+   }
+  },
+  {
+   "base": [925, 253],
+   "halfWidth": 10,
+   "height": 22,
+   "sound": "miyav",
+   "tail": {
+    "kind": "drawn",
+    "root": [932, 250],
+    "bend": [945, 253],
+    "tip": [944, 239],
+    "width": 1.7,
+    "color": "#8b6272",
+    "always": false
+   }
+  },
+  {
+   "base": [761, 394],
+   "halfWidth": 13,
+   "height": 43,
+   "sound": "prrr",
+   "tail": {
+    "kind": "drawn",
+    "root": [752, 389],
+    "bend": [740, 392],
+    "tip": [742, 374],
+    "width": 2.1,
+    "color": "#edbfc3",
+    "always": false
+   }
+  },
+  {
+   "base": [1033, 602],
+   "halfWidth": 17,
+   "height": 24,
+   "sound": "mırnav",
+   "tail": {
+    "kind": "drawn",
+    "root": [1047, 597],
+    "bend": [1059, 600],
+    "tip": [1061, 588],
+    "width": 1.9,
+    "color": "#8f859b",
+    "always": true
+   }
+  },
+  {
+   "base": [787, 754],
+   "halfWidth": 12,
+   "height": 46,
+   "sound": "mırr",
+   "tail": {
+    "kind": "drawn",
+    "root": [779, 748],
+    "bend": [765, 752],
+    "tip": [767, 734],
+    "width": 2.2,
+    "color": "#a77972",
+    "always": false
+   }
+  },
+  {
+   "base": [217, 962],
+   "halfWidth": 46,
+   "height": 42,
+   "sound": "hrrr",
+   "tail": {
+    "kind": "bent",
+    "root": [252, 960],
+    "tip": [268, 967],
+    "move": [1, -8],
+    "radius": 11
+   }
+  },
+  {
+   "base": [626, 1105],
+   "halfWidth": 17,
+   "height": 47,
+   "sound": "miyav",
+   "tail": {
+    "kind": "drawn",
+    "root": [613, 1102],
+    "bend": [597, 1106],
+    "tip": [595, 1087],
+    "width": 2.5,
+    "color": "#79687e",
+    "always": true
+   }
+  },
+  {
+   "base": [1015, 1141],
+   "halfWidth": 19,
+   "height": 38,
+   "sound": "mırr"
+  }
+ ],
+ "wind": [
+  {
+   "center": [300, 90],
+   "radius": [420, 260],
+   "strength": 1
+  },
+  {
+   "center": [420, 480],
+   "radius": [210, 190],
+   "strength": 0.8
+  },
+  {
+   "center": [480, 200],
+   "radius": [180, 150],
+   "strength": 0.9
+  },
+  {
+   "center": [1010, 60],
+   "radius": [240, 170],
+   "strength": 0.9
+  },
+  {
+   "center": [1030, 360],
+   "radius": [130, 130],
+   "strength": 0.5
+  },
+  {
+   "center": [990, 1040],
+   "radius": [250, 220],
+   "strength": 0.75
+  },
+  {
+   "center": [760, 1290],
+   "radius": [200, 120],
+   "strength": 0.6
+  },
+  {
+   "center": [490, 1130],
+   "radius": [170, 150],
+   "strength": 0.7
+  },
+  {
+   "center": [110, 1180],
+   "radius": [230, 200],
+   "strength": 0.8
+  },
+  {
+   "center": [60, 940],
+   "radius": [110, 150],
+   "strength": 0.8
+  },
+  {
+   "center": [300, 1330],
+   "radius": [320, 120],
+   "strength": 0.55
+  },
+  {
+   "center": [1000, 1330],
+   "radius": [220, 130],
+   "strength": 0.7
+  },
+  {
+   "center": [560, 700],
+   "radius": [60, 60],
+   "strength": 0.3
+  },
+  {
+   "center": [940, 740],
+   "radius": [60, 110],
+   "strength": 0.5
+  }
+ ]
+}
